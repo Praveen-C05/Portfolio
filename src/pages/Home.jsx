@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import { Preloader } from "../components/layout/Preloader";
-import { SceneCanvas } from "../components/three/SceneCanvas";
 import { CustomCursor } from "../components/layout/CustomCursor";
 import { Navbar } from "../components/layout/Navbar";
 import { HeroSection } from "../components/sections/HeroSection";
@@ -16,31 +15,24 @@ export const Home = () => {
   const [isLoaded, setIsLoaded] = useState(false);
 
   return (
-    <div className="relative min-h-screen bg-[#101315] text-[#F4F6F2] font-sans overflow-x-hidden selection:bg-[#B8FF45] selection:text-[#101315]">
+    <div className="relative min-h-screen bg-[#F8FAFC] text-[#0F172A] font-sans overflow-x-clip selection:bg-[#0284C7] selection:text-white">
       
       {/* High-Tech Luxury Preloader Screen */}
-      <Preloader onComplete={() => setIsLoaded(true)} />
+      <Preloader onComplete={() => setIsLoaded(true)} sceneReady={true} />
 
       {/* Desktop Custom Cursor */}
       <CustomCursor />
 
-      {/* Persistent 3D WebGL Three.js Scene */}
-      <SceneCanvas />
-
       {/* Global Fixed Navbar with Scroll Progress */}
       <Navbar isLoaded={isLoaded} />
 
-      {/* Main Narrative Chapters — Prerendered in background and revealed smoothly once 100% ready */}
-      <main
-        className={`relative z-10 flex flex-col items-stretch w-full transition-opacity duration-700 ease-out ${
-          isLoaded ? "opacity-100" : "opacity-0 pointer-events-none"
-        }`}
-      >
+      {/* Main Narrative Chapters — Rendered immediately for SEO/LCP behind preloader curtain */}
+      <main className="relative z-10 flex flex-col items-stretch w-full">
         <HeroSection isLoaded={isLoaded} />
         <AboutSection />
-        <SkillsSection />
         <ProjectsSection />
         <ExperienceSection />
+        <SkillsSection />
         <EducationSection />
         <ContactSection />
         <Footer />

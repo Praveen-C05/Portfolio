@@ -71,7 +71,7 @@ export const HeroSection = () => {
       className="relative min-h-screen bg-[#101315] text-[#F4F6F2] overflow-hidden flex flex-col justify-between pt-28 pb-10 px-4 md:px-8 lg:px-14 select-none"
       style={{
         backgroundImage: `
-          radial-gradient(circle at 75% 45%, rgba(184, 255, 69, 0.04) 0%, transparent 50%),
+          radial-gradient(circle at 75% 45%, rgba(0, 210, 255, 0.04) 0%, transparent 50%),
           radial-gradient(circle at 30% 60%, rgba(217, 224, 223, 0.03) 0%, transparent 60%)
         `,
       }}
@@ -87,7 +87,7 @@ export const HeroSection = () => {
         <defs>
           <linearGradient id="topoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.4" />
-            <stop offset="50%" stopColor="#B8FF45" stopOpacity="0.1" />
+            <stop offset="50%" stopColor="#00D2FF" stopOpacity="0.1" />
             <stop offset="100%" stopColor="#D9E0DF" stopOpacity="0.3" />
           </linearGradient>
         </defs>
@@ -127,7 +127,7 @@ export const HeroSection = () => {
           
           {/* Section Indicator: 01 — HOME */}
           <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-white/10 bg-white/[0.03] backdrop-blur-md">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#B8FF45] animate-pulse" />
+            <span className="w-1.5 h-1.5 rounded-full bg-[#00D2FF] animate-pulse" />
             <span className="text-xs font-mono tracking-widest text-[#F4F6F2]/70 uppercase">
               01 — HOME
             </span>
@@ -175,7 +175,7 @@ export const HeroSection = () => {
           {/* Quick Stats / Tech Stack Mini Tags */}
           <div className="pt-4 flex items-center gap-6 text-xs text-[#F4F6F2]/50 font-mono">
             <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-[#B8FF45]" />
+              <span className="w-2 h-2 rounded-full bg-[#00D2FF]" />
               <span>Full-Stack & Cloud Architecture</span>
             </div>
             <div className="hidden sm:flex items-center gap-2">
@@ -200,7 +200,7 @@ export const HeroSection = () => {
             <div
               className="absolute w-[280px] h-[280px] rounded-full blur-[80px] opacity-25 pointer-events-none"
               style={{
-                background: "radial-gradient(circle, #B8FF45 0%, #61DAFB 40%, transparent 70%)",
+                background: "radial-gradient(circle, #00D2FF 0%, #61DAFB 40%, transparent 70%)",
                 transform: "translateZ(-80px)",
               }}
             />
@@ -220,8 +220,8 @@ export const HeroSection = () => {
             <div
               className="absolute w-[380px] h-[140px] sm:w-[500px] sm:h-[190px] rounded-[50%] pointer-events-none animate-spin-reverse-slow"
               style={{
-                border: "1px solid rgba(184, 255, 69, 0.3)",
-                boxShadow: "0 0 20px rgba(184, 255, 69, 0.12)",
+                border: "1px solid rgba(0, 210, 255, 0.3)",
+                boxShadow: "0 0 20px rgba(0, 210, 255, 0.12)",
                 transform: "rotateX(58deg) rotateY(-35deg) translateZ(30px)",
               }}
             />
@@ -245,7 +245,7 @@ export const HeroSection = () => {
             />
 
             <div
-              className="absolute bottom-12 left-6 w-14 h-14 border border-[#B8FF45]/30 rotate-12 pointer-events-none opacity-40"
+              className="absolute bottom-12 left-6 w-14 h-14 border border-[#00D2FF]/30 rotate-12 pointer-events-none opacity-40"
               style={{
                 transform: `translateZ(40px) translateX(${-mousePos.x * 15}px)`,
               }}
@@ -261,7 +261,7 @@ export const HeroSection = () => {
                 boxShadow: `
                   inset -18px -18px 45px rgba(0, 0, 0, 0.9),
                   inset 14px 14px 30px rgba(255, 255, 255, 0.8),
-                  inset 0 0 25px rgba(184, 255, 69, 0.25),
+                  inset 0 0 25px rgba(0, 210, 255, 0.25),
                   0 25px 60px rgba(0, 0, 0, 0.85),
                   0 0 35px rgba(217, 224, 223, 0.2)
                 `,
@@ -276,11 +276,11 @@ export const HeroSection = () => {
                   background: `
                     conic-gradient(
                       from 180deg at 50% 50%,
-                      rgba(184, 255, 69, 0.5) 0deg,
+                      rgba(0, 210, 255, 0.5) 0deg,
                       rgba(97, 218, 251, 0.6) 80deg,
                       rgba(255, 255, 255, 0.8) 160deg,
                       rgba(237, 139, 0, 0.4) 240deg,
-                      rgba(184, 255, 69, 0.5) 360deg
+                      rgba(0, 210, 255, 0.5) 360deg
                     )
                   `,
                 }}
@@ -294,7 +294,7 @@ export const HeroSection = () => {
               {/* Developer Workstation Hologram / Center Core Emblem */}
               <div className="relative z-10 flex flex-col items-center justify-center p-3 text-center pointer-events-none">
                 <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-black/40 backdrop-blur-md border border-white/30 flex items-center justify-center shadow-lg mb-1">
-                  <Layers className="w-5 h-5 sm:w-6 sm:h-6 text-[#B8FF45]" />
+                  <Layers className="w-5 h-5 sm:w-6 sm:h-6 text-[#00D2FF]" />
                 </div>
                 <span className="text-[10px] tracking-widest font-mono text-white/90 uppercase font-bold drop-shadow">
                   CORE ARCH
@@ -344,9 +344,9 @@ export const HeroSection = () => {
                   <div className="flex items-center gap-1">
                     <span className="w-1.5 h-1.5 rounded-full bg-red-500/80" />
                     <span className="w-1.5 h-1.5 rounded-full bg-yellow-500/80" />
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#B8FF45]" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#00D2FF]" />
                   </div>
-                  <div className="space-y-1 font-mono text-[6px] sm:text-[7px] text-[#B8FF45]/80">
+                  <div className="space-y-1 font-mono text-[6px] sm:text-[7px] text-[#00D2FF]/80">
                     <div>$ aws deploy --prod</div>
                     <div className="text-white/60">✓ 99.9% uptime</div>
                   </div>
@@ -366,19 +366,19 @@ export const HeroSection = () => {
         
         {/* Left: Camera Motion */}
         <div className="flex items-center gap-2">
-          <ChevronLeft className="w-4 h-4 text-[#B8FF45]" />
+          <ChevronLeft className="w-4 h-4 text-[#00D2FF]" />
           <span>Camera motion / 360° dynamic view</span>
         </div>
 
         {/* Center: Scroll-triggered 3D Transformations */}
         <a
           href="#about"
-          className="group flex items-center gap-3 px-4 py-1.5 rounded-full border border-white/10 bg-white/[0.03] backdrop-blur-md hover:border-[#B8FF45]/50 transition-colors"
+          className="group flex items-center gap-3 px-4 py-1.5 rounded-full border border-white/10 bg-white/[0.03] backdrop-blur-md hover:border-[#00D2FF]/50 transition-colors"
         >
           <div className="w-2.5 h-4 rounded-full border border-white/40 flex items-start justify-center p-0.5">
-            <div className="w-1 h-1 rounded-full bg-[#B8FF45] animate-bounce" />
+            <div className="w-1 h-1 rounded-full bg-[#00D2FF] animate-bounce" />
           </div>
-          <span className="text-[#F4F6F2]/80 group-hover:text-[#B8FF45] transition-colors">
+          <span className="text-[#F4F6F2]/80 group-hover:text-[#00D2FF] transition-colors">
             Scroll-triggered 3D transformations
           </span>
         </a>
@@ -388,10 +388,10 @@ export const HeroSection = () => {
           <span>Multi-layer parallax</span>
           <span className="text-white/20">••••••••</span>
           <div className="flex items-center gap-1 text-[#F4F6F2]/70">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#B8FF45]" />
+            <span className="w-1.5 h-1.5 rounded-full bg-[#00D2FF]" />
             <span>Interactive</span>
           </div>
-          <ChevronRight className="w-4 h-4 text-[#B8FF45]" />
+          <ChevronRight className="w-4 h-4 text-[#00D2FF]" />
         </div>
 
       </div>

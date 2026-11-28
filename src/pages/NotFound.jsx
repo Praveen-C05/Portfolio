@@ -1,8 +1,32 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { ArrowLeft, Home } from "lucide-react";
 
 export const NotFound = () => {
+  useEffect(() => {
+    const prevTitle = document.title;
+    document.title = "404 — Page Not Found | Praveen P";
+
+    let robotsMeta = document.querySelector('meta[name="robots"]');
+    const created = !robotsMeta;
+    const prevContent = robotsMeta ? robotsMeta.getAttribute("content") : null;
+    if (!robotsMeta) {
+      robotsMeta = document.createElement("meta");
+      robotsMeta.setAttribute("name", "robots");
+      document.head.appendChild(robotsMeta);
+    }
+    robotsMeta.setAttribute("content", "noindex, nofollow");
+
+    return () => {
+      document.title = prevTitle;
+      if (created && robotsMeta.parentNode) {
+        robotsMeta.parentNode.removeChild(robotsMeta);
+      } else if (prevContent !== null) {
+        robotsMeta.setAttribute("content", prevContent);
+      }
+    };
+  }, []);
+
   return (
     <main
       className="relative w-full min-h-[100svh] bg-black overflow-x-hidden select-none flex flex-col justify-between"

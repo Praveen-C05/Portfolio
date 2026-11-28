@@ -3,35 +3,54 @@
 
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/png" href="/projects/banner.png" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
   <meta name="theme-color" content="#101315" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Praveen P" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="format-detection" content="telephone=no" />
+
+  <!-- Icons & Web App Manifest -->
+  <link rel="icon" type="image/svg+xml" href="/app-icon.svg" />
+  <link rel="apple-touch-icon" href="/app-icon.svg" />
+  <link rel="manifest" href="/site.webmanifest" />
 
   <!-- Primary Meta Tags -->
-  <title>Praveen P | The Architecture of Intelligence</title>
-  <meta name="title" content="Praveen P | The Architecture of Intelligence" />
+  <title>Praveen P — Cloud &amp; Full Stack Engineer | React, Node.js, AWS</title>
+  <meta name="title" content="Praveen P — Cloud & Full Stack Engineer | React, Node.js, AWS" />
   <meta name="description"
-    content="A digital system by Praveen P, Cloud & Full Stack Engineer. A cinematic 3D architectural journey through scalable systems, serverless cloud, and software intelligence." />
+    content="Portfolio of Praveen P, a Cloud & Full Stack Engineer in Bengaluru building scalable React, Node.js, Java Spring Boot, AWS Lambda, and DynamoDB systems." />
   <meta name="keywords"
-    content="Praveen P, Cloud Engineer, Full Stack Engineer, Node.js, React, AWS, DynamoDB, MongoDB, Java, Bengaluru, Awwwards" />
+    content="Praveen P, Cloud Engineer, Full Stack Engineer, Full Stack Developer Bengaluru, React.js, Node.js, Express.js, Java, Spring Boot, AWS Lambda, DynamoDB, MongoDB, MySQL, SaaS Architecture" />
   <meta name="author" content="Praveen P" />
-  <link rel="canonical" href="https://praveen-p.vercel.app" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow" />
+  <link rel="canonical" href="https://praveen-p.vercel.app/" />
 
-  <!-- Open Graph / Facebook -->
+  <!-- Open Graph / Facebook / LinkedIn -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://praveen-p.vercel.app" />
-  <meta property="og:title" content="Praveen P | The Architecture of Intelligence" />
+  <meta property="og:site_name" content="Praveen P — Portfolio" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:url" content="https://praveen-p.vercel.app/" />
+  <meta property="og:title" content="Praveen P — Cloud & Full Stack Engineer | React, Node.js, AWS" />
   <meta property="og:description"
-    content="A digital system by Praveen P, Cloud & Full Stack Engineer. Transforming 3D architecture, serverless cloud systems, and production software." />
-  <meta property="og:image" content="/hero-mockup.jpg" />
+    content="Cloud & Full Stack Engineer specializing in React, Node.js, Java Spring Boot, AWS Lambda serverless APIs, DynamoDB, and multi-tenant SaaS architectures." />
+  <meta property="og:image" content="https://praveen-p.vercel.app/og-image.jpg" />
+  <meta property="og:image:secure_url" content="https://praveen-p.vercel.app/og-image.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Praveen P — Cloud and Full Stack Engineer portfolio preview" />
 
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image" />
-  <meta property="twitter:url" content="https://praveen-p.vercel.app" />
-  <meta property="twitter:title" content="Praveen P — Cloud & Full Stack Engineer" />
-  <meta property="twitter:description"
-    content="Building scalable applications, connected systems, and cloud-powered experiences." />
-  <meta property="twitter:image" content="/hero-mockup.jpg" />
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://praveen-p.vercel.app/" />
+  <meta name="twitter:title" content="Praveen P — Cloud & Full Stack Engineer" />
+  <meta name="twitter:description"
+    content="Building scalable web applications, serverless AWS Lambda APIs, and cloud-powered software systems." />
+  <meta name="twitter:image" content="https://praveen-p.vercel.app/og-image.jpg" />
+  <meta name="twitter:image:alt" content="Praveen P — Cloud and Full Stack Engineer portfolio preview" />
 
   <!-- Google Fonts: Sora, Instrument Serif, Plus Jakarta Sans, Inter, JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -40,17 +59,229 @@
     href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;450;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
     rel="stylesheet" />
 
-  <!-- Mainframe Typography Fonts -->
-  <link rel="stylesheet"
-    href="https://db.onlinewebfonts.com/c/5ac3fe7c6abd2f62067f266d89671492?family=HelveticaNowDisplay-Medium"
-    type="text/css" />
-  <link rel="stylesheet"
-    href="https://db.onlinewebfonts.com/c/1aa3377e489837a26d019bba501e779d?family=HelveticaNowDisplayW01-Rg"
-    type="text/css" />
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://praveen-p.vercel.app/#website",
+          "url": "https://praveen-p.vercel.app/",
+          "name": "Praveen P — Cloud & Full Stack Engineer",
+          "description": "Portfolio of Praveen P, Cloud & Full Stack Engineer specializing in React, Node.js, Java Spring Boot, AWS serverless architecture, and scalable web applications.",
+          "inLanguage": "en-IN",
+          "publisher": {
+            "@id": "https://praveen-p.vercel.app/#person"
+          }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://praveen-p.vercel.app/#profilepage",
+          "url": "https://praveen-p.vercel.app/",
+          "name": "Praveen P — Cloud & Full Stack Engineer Portfolio",
+          "isPartOf": {
+            "@id": "https://praveen-p.vercel.app/#website"
+          },
+          "mainEntity": {
+            "@id": "https://praveen-p.vercel.app/#person"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://praveen-p.vercel.app/#person",
+          "name": "Praveen P",
+          "url": "https://praveen-p.vercel.app/",
+          "image": "https://praveen-p.vercel.app/og-image.jpg",
+          "jobTitle": "Cloud & Full Stack Engineer",
+          "description": "Full Stack Developer with hands-on experience in scalable web applications, RESTful APIs, serverless architecture on AWS, secure JWT/RBAC authentication, and database optimization.",
+          "email": "mailto:mr5praveen55@gmail.com",
+          "telephone": "+91-63628-27581",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Bengaluru",
+            "addressRegion": "Karnataka",
+            "addressCountry": "IN"
+          },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "CMR University",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Bengaluru",
+              "addressRegion": "Karnataka",
+              "addressCountry": "IN"
+            }
+          },
+          "knowsAbout": [
+            "React.js",
+            "Node.js",
+            "Express.js",
+            "Java",
+            "Spring Boot",
+            "AWS Lambda",
+            "Amazon API Gateway",
+            "Amazon S3",
+            "AWS EC2",
+            "Amazon DynamoDB",
+            "MongoDB",
+            "MySQL",
+            "REST APIs",
+            "SaaS Architecture",
+            "JWT Authentication",
+            "Role-Based Access Control"
+          ],
+          "sameAs": [
+            "https://github.com/Praveen-C05",
+            "https://linkedin.com/in/mr5praveen"
+          ]
+        },
+        {
+          "@type": "ItemList",
+          "@id": "https://praveen-p.vercel.app/#projects-list",
+          "name": "Engineering Projects by Praveen P",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "MONARC ERP — Multi-Tenant SaaS Platform",
+                "applicationCategory": "BusinessApplication",
+                "operatingSystem": "Web",
+                "url": "https://6th-monarc.vercel.app/",
+                "author": { "@id": "https://praveen-p.vercel.app/#person" },
+                "description": "Multi-tenant institutional ERP engineered with the MERN stack (React, Node.js, Express, MongoDB) and deployed on AWS EC2 and Amazon S3. Designed for 1,000+ users capacity."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "LUNA Health System",
+                "applicationCategory": "HealthApplication",
+                "operatingSystem": "Web",
+                "author": { "@id": "https://praveen-p.vercel.app/#person" },
+                "description": "Healthcare backend REST APIs built using Node.js, Express, AWS Lambda, API Gateway, DynamoDB single-table design, and Amazon S3."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "Road Safety Monitoring System",
+                "applicationCategory": "IoTApplication",
+                "operatingSystem": "Embedded / Web",
+                "url": "https://github.com/Praveen-C05",
+                "author": { "@id": "https://praveen-p.vercel.app/#person" },
+                "description": "Hardware-based safety monitoring with live sensor and GPS telemetry built with ESP32, Arduino, and ThingSpeak cloud ingestion."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "CmrVibeWaves Broadcasting Portal",
+                "applicationCategory": "WebApplication",
+                "operatingSystem": "Web",
+                "url": "https://github.com/Praveen-C05/Dynamic-webPage",
+                "author": { "@id": "https://praveen-p.vercel.app/#person" },
+                "description": "Dynamic campus broadcasting platform built with PHP, MySQL, JavaScript, and HTML/CSS with optimized relational database queries."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "React Movie App",
+                "applicationCategory": "EntertainmentApplication",
+                "operatingSystem": "Web",
+                "url": "https://github.com/Praveen-C05/react",
+                "author": { "@id": "https://praveen-p.vercel.app/#person" },
+                "description": "Reactive movie discovery application integrating TMDB API endpoints with dynamic search debouncing and Appwrite cloud database backend."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "Railway Reservation System",
+                "applicationCategory": "DatabaseApplication",
+                "operatingSystem": "Desktop / Web",
+                "url": "https://github.com/Praveen-C05/railway-reservation-DBMS.git",
+                "author": { "@id": "https://praveen-p.vercel.app/#person" },
+                "description": "Relational database management system for train ticketing and seat allocations engineered in MySQL with 3NF normalization and ACID transactions."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "GitHub Developer Hub & Repositories",
+                "applicationCategory": "DeveloperApplication",
+                "operatingSystem": "Web",
+                "url": "https://github.com/Praveen-C05",
+                "author": { "@id": "https://praveen-p.vercel.app/#person" },
+                "description": "Centralized open-source developer hub and code repositories showcasing full-stack systems, cloud architectures, and REST APIs."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
 </head>
 
 <body class="bg-[#101315] text-[#F4F6F2] font-sans antialiased overflow-x-hidden">
   <div id="root"></div>
+  <noscript>
+    <main
+      style="max-width:900px;margin:40px auto;padding:24px;font-family:system-ui,sans-serif;color:#f4f6f2;background:#101315;">
+      <h1>Praveen P — Full Stack Developer &amp; Cloud Specialist</h1>
+      <p>Full Stack Developer based in Bengaluru, Karnataka, India with hands-on experience in React, Next.js,
+        TypeScript, Node.js, Express, Java, AWS Lambda, Amazon DynamoDB, Amazon S3, MongoDB, PostgreSQL, Prisma ORM, and
+        MySQL.</p>
+      <h2>Experience</h2>
+      <ul>
+        <li><strong>Intern – Full Stack Developer — Shrestha Cloud Solutions Pvt. Ltd.</strong> (01 July 2026 – 30
+          November 2026): Contributed to Incrito Web, Incrito Hire, Incrito Academy, and Incrito Platform using React,
+          Next.js, TypeScript, Payload CMS, Node.js, and MongoDB.</li>
+        <li><strong>Backend Developer Intern — Pytheos Health Systems</strong> (June 2025 – August 2025): Built 15+
+          serverless REST APIs using AWS Lambda, API Gateway, DynamoDB, MongoDB, JWT/RBAC, and Amazon S3.</li>
+      </ul>
+      <h2>Engineering Projects</h2>
+      <ul>
+        <li><strong>MONARC ERP</strong> — Multi-tenant institutional ERP built using MERN and AWS. Designed for 1,000+
+          users capacity.</li>
+        <li><strong>LUNA Health System</strong> — Healthcare backend APIs and secure cloud workflows (Node.js, AWS
+          Lambda, DynamoDB, S3).</li>
+        <li><strong>Road Safety Monitoring System</strong> — Hardware-based safety monitoring with live sensor and GPS
+          telemetry (ESP32, Arduino, ThingSpeak).</li>
+        <li><strong>CmrVibeWaves Broadcasting Portal</strong> — Dynamic campus broadcasting platform with optimized
+          relational scheduling (PHP, MySQL, JavaScript).</li>
+        <li><strong>React Movie App</strong> — Movie discovery platform with TMDB API search debouncing and Appwrite
+          backend sync (React, Tailwind CSS, Appwrite).</li>
+        <li><strong>Railway Reservation System</strong> — Relational database system for managing train reservations
+          built using MySQL with 3NF normalization.</li>
+        <li><strong>GitHub Developer Hub &amp; Repositories</strong> — Curated open-source repositories and cloud
+          architectural patterns.</li>
+      </ul>
+      <h2>Education</h2>
+      <p>Bachelor of Computer Applications (BCA) — Cloud Computing Specialization, CMR University, Bengaluru (CGPA:
+        8.1). NPTEL Cloud Computing (Elite), IBM Cybersecurity Fundamentals, IBM Web Development Fundamentals.</p>
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:mr5praveen55@gmail.com">mr5praveen55@gmail.com</a> | <a
+          href="https://github.com/Praveen-C05">GitHub</a> | <a href="https://linkedin.com/in/mr5praveen">LinkedIn</a> |
+        <a href="/PraveenP_resume.pdf">Resume (PDF)</a>
+      </p>
+    </main>
+  </noscript>
   <script type="module" src="/src/main.jsx"></script>
 </body>
 

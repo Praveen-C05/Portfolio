@@ -1,0 +1,22 @@
+{
+  "name": "Praveen P — Cloud & Full Stack Engineer",
+  "short_name": "Praveen P",
+  "description": "Portfolio of Praveen P, Cloud & Full Stack Engineer specializing in React, Node.js, Java Spring Boot, AWS Lambda, DynamoDB, and scalable SaaS systems.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101315",
+  "theme_color": "#101315",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/og-image.jpg",
+      "sizes": "1200x630",
+      "type": "image/jpeg"
+    }
+  ]
+}

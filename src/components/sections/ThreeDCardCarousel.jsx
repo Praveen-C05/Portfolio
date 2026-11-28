@@ -18,7 +18,7 @@ const CARD_VIDEOS = [
 
 // Nine premium solid colors to clearly track the cards
 const CARD_COLORS = [
-  '#FF3B30', // Apple Red
+  '#00D2FF', // Apple Red
   '#FF9500', // Apple Orange
   '#FFCC00', // Apple Yellow
   '#34C759', // Apple Green
